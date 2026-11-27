@@ -264,7 +264,7 @@ span {
   }
   21%,
   40% {
-    content: "Web Designer";
+    content: "IT Support Specialist";
   }
   41%,
   60% {
@@ -272,11 +272,11 @@ span {
   }
   61%,
   80% {
-    content: "Web Developer";
+    content: "Web Designer";
   }
   81%,
   100% {
-    content: "Visual Storyteller";
+    content: "Web Developer";
   }
 }
 @keyframes typing {
